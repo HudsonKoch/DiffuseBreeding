@@ -38,6 +38,8 @@ import DiffuseBreeding
 Convert from a list of genotypes into dataloaders which can be passed into the model:
 
 ```python
+prepared = encoder_and_tensor(data)
+SEQ_LENGTH = data.shape[1]
 
 ```
 
@@ -53,7 +55,7 @@ DNA_Diffusion = DNATransformer(timesteps=200,d_model=256,n_heads=8,n_layers=6,ma
 Trains a diffusion model to learn to generate realistic looking genotypes of your choice of GBS data:
 
 ```python
-
+history = train_diffusion(DNA_Diffusion, prepared, epochs=10)
 ```
 
 ## Training the Prediction Head 
@@ -61,7 +63,7 @@ Trains a diffusion model to learn to generate realistic looking genotypes of you
 Trains a attnetion model to predicted your trait. In later iterations there will be multiple models allowing you more modes of prediction: 
 
 ```python
-
+predictor, info = train_prediction_head(prepared, total_scores)
 ```
 
 ## Generate Ideotypes
@@ -69,7 +71,7 @@ Trains a attnetion model to predicted your trait. In later iterations there will
 Generates ideotypes and the predicted phenotype going along with them:
 
 ```python
-
+result = generate_ideotype(DNA_Diffusion, predictor, num_candidates=500,guidance_scale=1, target_trait=None)
 ```
 
 
