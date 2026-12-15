@@ -10,6 +10,10 @@ DiffuseBreeding is a software framework for simulating ideotypes using genomic a
 - **Ideotype simulation** Using the combined models you will be able generate and ideotype via diffusion. 
 - **Breeding Selection** Using the package you will also be able to guide selection decisions to consistently and reproducible be able to create the predicted ideotype.
 
+## Why Use This 
+
+This software shifts the breeding paradigm from selecting individuals based on a trait of interest to generating an ideal genotype and then selecting individuals based on how efficiently they can reach that target genotype.
+
 ## Installation
 
 Clone the repository from GitHub:
