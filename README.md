@@ -3,7 +3,7 @@
 
 **Genomic breeding simulation and multi-criteria optimization for ideotype design and genetic improvement.**
 
-DiffuseBreeding is a software framework for simulating ideotypes using genomic and phenotypic data for target traits. It also provides multi-criteria optimization tools to support breeding selection and genetic improvement guided by ideotype.
+DiffuseBreeding is a software framework for simulating ideotypes using genomic and phenotypic data for target traits. It also provides multi-criteria optimization tools to support breeding selection and genetic improvement guided by ideotype. This software is meant for the use of GBS data although later verision may become better optimized for larger datasets. The inputs of this data will be GBS data in the formate displayed below and phenotypes. The current version of this model is only able to optimize for a single phenotype at a time, however later version will contain a cost function which allows for the optimization of several traits at once. 
 
 ## Features
 
