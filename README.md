@@ -31,9 +31,43 @@ Import DiffuseBreeding into your Python environment:
 
 ```python
 import DiffuseBreeding
-
-# Example usage
 ```
+
+## Preparing Data 
+
+Convert from a list of genotypes into dataloaders which can be passed into the model:
+
+```python
+
+```
+
+## Training the Diffusion Model 
+
+Trains a diffusion model to learn to generate realistic looking genotypes of your choice of GBS data:
+
+```python
+
+```
+
+## Training the Prediction Head 
+
+Trains a attnetion model to predicted your trait. In later iterations there will be multiple models allowing you more modes of prediction: 
+
+```python
+
+```
+
+## Generate Ideotypes
+
+Generates ideotypes and the predicted phenotype going along with them:
+
+```python
+
+```
+
+
+
+
 
 ## Documentation
 
