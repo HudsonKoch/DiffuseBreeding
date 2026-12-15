@@ -41,12 +41,19 @@ Convert from a list of genotypes into dataloaders which can be passed into the m
 
 ```
 
+## Load in the Diffusion Model 
+
+```python
+DNA_Diffusion = DNATransformer(timesteps=200,d_model=256,n_heads=8,n_layers=6,max_length=SEQ_LENGTH)
+```
+
+
 ## Training the Diffusion Model 
 
 Trains a diffusion model to learn to generate realistic looking genotypes of your choice of GBS data:
 
 ```python
-DNA_Diffusion = DNATransformer(timesteps=200,d_model=256,n_heads=8,n_layers=6,max_length=SEQ_LENGTH)
+
 ```
 
 ## Training the Prediction Head 
