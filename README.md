@@ -15,7 +15,7 @@ DiffuseBreeding is a software framework for simulating ideotypes using genomic a
 Clone the repository from GitHub:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DiffuseBreeding.git
+git clone https://github.com/HudsonKoch/DiffuseBreeding.git
 cd DiffuseBreeding
 ```
 
