@@ -46,6 +46,8 @@ import DiffuseBreeding as db
 
 This contains the example notebook with some proof of concept:
 
+[![Open In Colab](https://google.com)](https://google.com)
+
 
 
 ## Contributing
