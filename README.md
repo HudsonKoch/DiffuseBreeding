@@ -67,7 +67,7 @@ history = db.train_diffusion(DNA_Diffusion, prepared, epochs=10)
 Trains a attnetion model to predicted your trait. In later iterations there will be multiple models allowing you more modes of prediction: 
 
 ```python
-predictor, info = db.train_prediction_head(prepared, total_scores)
+predictor, info = db.train_prediction_head(prepared)
 ```
 
 ## Generate Ideotypes
