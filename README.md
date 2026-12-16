@@ -42,6 +42,11 @@ import DiffuseBreeding as db
 | [Selection and Breeding](vignettes/Selection-and-Breeding.md) | Use generated candidates to inform breeding selection and consider practical limitations. |
 | [Theory Behind This Page](vignettes/Theory-Behind-this-Page.md) | Learn how discrete diffusion and predictor-guided generation work. |
 
+## Example Notebook 
+
+This contains the example notebook with some proof of concept
+
+
 ## Contributing
 
 Contributions are welcome. Open an issue to report a problem or suggest an improvement, or submit a pull request with your changes.
