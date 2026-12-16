@@ -27,6 +27,6 @@ The adjusted distributions are sampled, and a growing portion of masked SNP posi
 
 ## Limitations
 
-Guidance optimizes the learned predictor, not a directly observed biological outcome. Prediction errors, population bias, and generated sequences outside the training distribution can all affect results. The current implementation predicts one phenotype and does not model explicit inheritance, linkage, crosses, or multi-trait trade-offs. Candidate results should therefore be treated as computational proposals and independently validated.
+Guidance optimizes the learned predictor, not a directly observed biological outcome. Prediction errors, population bias, and generated sequences outside the training distribution can all affect results. The current implementation predicts one phenotype and does not model explicit multi-trait trade-offs, marker LD with candidate genes, inheritance, ect. Candidate results should therefore be treated as computational proposals and independently validated.
 
 For usage and workflow guidance, see [Diffuse Prediction](Diffuse-Prediction.md) and [Selection and Breeding](Selection-and-Breeding.md).
