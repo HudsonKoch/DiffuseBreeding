@@ -38,9 +38,9 @@ import DiffuseBreeding as db
 
 | Page | Description |
 | --- | --- |
-| [Diffuse Prediction](Diffuse-Prediction.md) | Prepare data, train the diffusion model and predictor, generate ideotypes, and visualize results. |
-| [Selection and Breeding](Selection-and-Breeding.md) | Use generated candidates to inform breeding selection and consider practical limitations. |
-| [Theory Behind This Page](Theory-Behind-this-Page.md) | Learn how discrete diffusion and predictor-guided generation work. |
+| [Diffuse Prediction](vignettes/Diffuse-Prediction.md) | Prepare data, train the diffusion model and predictor, generate ideotypes, and visualize results. |
+| [Selection and Breeding](vignettes/Selection-and-Breeding.md) | Use generated candidates to inform breeding selection and consider practical limitations. |
+| [Theory Behind This Page](vignettes/Theory-Behind-this-Page.md) | Learn how discrete diffusion and predictor-guided generation work. |
 
 ## Contributing
 
