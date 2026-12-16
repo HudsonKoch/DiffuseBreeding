@@ -40,7 +40,7 @@ import DiffuseBreeding as db
 
 ## Data Needed 
 
-The package requires you have some sort of sequencing data in its BASE PAIR combination an example is displayed below, phenotypes for each trait are also needed:
+The package requires you have some sort of sequencing data in its BASE PAIR combination an example is displayed below, phenotypes for each individual are also needed:
 
 
 
