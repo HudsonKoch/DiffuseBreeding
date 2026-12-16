@@ -87,8 +87,16 @@ Generate ideotypes along with their predicted phenotypes.
 `guidance_scale` determines how strongly the prediction head influences the generation process, with values ranging from 0 to 1. Higher values give the prediction head more influence over the generated trait, but may come at the cost of generating less realistic genotypes.
 
 ```python
-result = db.generate_ideotype(DNA_Diffusion, predictor, num_candidates=500,guidance_scale=0.5, target_trait=None)
+results = db.generate_ideotype(DNA_Diffusion, predictor, num_candidates=500,guidance_scale=0.5, target_trait=None)
 ```
+## Visualize the Results
+
+Visualize the results and view the genotypes and there expected phenotypes which are the breeding targets 
+
+```python
+summary, fig = db.plot_ideotye_results(results, population_phenotype = phenotype)
+```
+
 
 ## Documentation
 
