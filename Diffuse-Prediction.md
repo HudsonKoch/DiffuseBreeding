@@ -30,13 +30,7 @@ sequence_length = prepared.seq_length
 Create and train a Transformer denoiser. Set `max_length` to the number of SNPs in each individual:
 
 ```python
-diffusion = db.DNATransformer(
-    timesteps=200,
-    d_model=256,
-    n_heads=8,
-    n_layers=6,
-    max_length=sequence_length,
-)
+diffusion = db.DNATransformer(timesteps=200,d_model=256,n_heads=8,n_layers=6,max_length=sequence_length)
 diffusion_history = db.train_diffusion(diffusion, prepared, epochs=10)
 ```
 
@@ -57,13 +51,7 @@ The returned predictor stores the phenotype scaling statistics learned from the 
 Generate candidate genotypes guided by the predictor:
 
 ```python
-results = db.generate_ideotype(
-    diffusion,
-    predictor,
-    num_candidates=500,
-    guidance_scale=0.5,
-    target_trait=None,
-)
+results = db.generate_ideotype(diffusion,predictor,num_candidates=500,guidance_scale=0.5,target_trait=None)
 ```
 
 With `target_trait=None`, generation aims to maximize the predicted phenotype. Set `target_trait` to a numeric value to guide generation toward that value, in the original phenotype units. `guidance_scale` controls how strongly the predictor influences generation; stronger guidance may reduce genotype realism. Use `seed` for repeatable sampling.
@@ -75,10 +63,7 @@ With `target_trait=None`, generation aims to maximize the predicted phenotype. S
 Compare generated candidates with the observed population:
 
 ```python
-summary, figure = db.plot_ideotype_results(
-    results,
-    population_phenotypes=phenotypes,
-)
+summary, figure = db.plot_ideotype_results(results,population_phenotypes=phenotypes)
 ```
 
 The function returns a summary table and a Matplotlib figure. It can also compare generated predictions with known true scores for simulated data by passing `true_generated`.
