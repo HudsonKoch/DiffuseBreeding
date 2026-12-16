@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "DiffuseBreeding"
+version = "0.1.0"
+description = "Genomic breeding simulation and multi-criteria optimization for ideotype design"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "scikit-learn>=1.2",
+    "matplotlib>=3.7",
+    "torch>=2.0",
+]
+
+[tool.setuptools]
+packages = ["DiffuseBreeding"]
