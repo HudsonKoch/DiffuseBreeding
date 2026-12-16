@@ -72,7 +72,7 @@ predictor, info = db.train_prediction_head(prepared)
 
 ## Generate Ideotypes
 
-Generates ideotypes and the predicted phenotype going along with them:
+Generates ideotypes and the predicted phenotype going along with them, target_trait is the value you would like for the target trait if you pick None it maximizes the trait:
 
 ```python
 result = db.generate_ideotype(DNA_Diffusion, predictor, num_candidates=500,guidance_scale=1, target_trait=None)
