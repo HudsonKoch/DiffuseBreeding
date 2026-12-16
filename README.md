@@ -49,6 +49,8 @@ SEQ_LENGTH = data.shape[1]
 
 ## Load in the Diffusion Model 
 
+Load in a diffusion model using with the length of the genomic data and allows you to customize the model
+
 ```python
 DNA_Diffusion = db.DNATransformer(timesteps=200,d_model=256,n_heads=8,n_layers=6,max_length=SEQ_LENGTH)
 ```
