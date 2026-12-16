@@ -44,7 +44,8 @@ import DiffuseBreeding as db
 
 ## Example Notebook 
 
-This contains the example notebook with some proof of concept
+This contains the example notebook with some proof of concept:
+
 
 
 ## Contributing
